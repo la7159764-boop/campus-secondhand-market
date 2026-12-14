@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" data-glass-style="clear">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校园集市 · iMac 客户端</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-portal="client" data-platform="imac">
+  <!-- macOS Tahoe 26 Clear Liquid Glass Floating Navigation Bar -->
+  <header class="ub-header lg-surface lg-dark" data-glass-tone="dark" data-no-refract="1" data-no-rim="1" role="banner">
+    <div class="ub-header-inner">
+      <div class="ub-header-left">
+        <span class="mac-traffic-lights" aria-hidden="true">
+          <span class="mac-dot red"></span>
+          <span class="mac-dot yellow"></span>
+          <span class="mac-dot green"></span>
+        </span>
+        <button class="ub-brand" id="brandHome" type="button" aria-label="返回校园集市首页">
+          <span class="ub-brand-word">校园集市</span>
+          <span class="ub-brand-sub">CAMPUS</span>
+        </button>
+      </div>
+
+      <nav class="ub-nav lg-segmented lg-dark" id="mainNav" aria-label="主导航"></nav>
+
+      <div class="ub-header-right">
+        <button type="button" class="ub-account-pill lg-surface lg-dark" data-glass-tone="dark" id="accountPillBtn">
+          <span class="ub-account-avatar" id="accountAvatar">林</span>
+          <span id="accountLabel">小林</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="ub-main" role="main"></main>
+
+  <footer class="ub-footer" role="contentinfo">
+    <div class="ub-footer-inner">
+      <div class="ub-footer-top">
+        <div>
+          <div class="ub-footer-brand">校园集市</div>
+          <p class="ub-footer-tagline">面向本校师生的可信闲置流转与供需匹配平台</p>
+        </div>
+        <div class="ub-footer-cols">
+          <div class="ub-footer-col">
+            <h4>浏览与交易</h4>
+            <button type="button" data-nav="market">闲置市场</button>
+            <button type="button" data-nav="publish">发布闲置</button>
+            <button type="button" data-nav="wants">求购广场</button>
+            <button type="button" data-nav="orders">我的订单</button>
+          </div>
+          <div class="ub-footer-col">
+            <h4>校园保障</h4>
+            <button type="button" data-nav="profile">校园学号认证</button>
+            <button type="button" data-nav="messages">站内安全沟通</button>
+            <button type="button" data-nav="profile">信用评价体系</button>
+          </div>
+          <div class="ub-footer-col">
+            <h4>交易贴士</h4>
+            <span>本平台仅面向本校实名师生</span>
+            <span>平台不托管资金，请当面验货付款</span>
+            <span>推荐在图书馆、食堂等公共区域面交</span>
+          </div>
+        </div>
+      </div>
+      <div class="ub-footer-bottom">
+        <span>© 2026 校园集市 CampusMarket</span>
+        <span>绿色低碳 · 校园闲置循环利用</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="ubModal" class="ub-modal lg-surface" data-gl-shader="1" aria-modal="true"></dialog>
+  <div id="ubToast" class="ub-toast lg-surface lg-dark" data-glass-tone="dark" role="status" aria-live="polite"></div>
+
+  <script src="liquid-glass.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

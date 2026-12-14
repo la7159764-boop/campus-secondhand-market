@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN" data-glass-style="clear">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>校园集市 · Android 客户端</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-portal="client" data-platform="android">
+  <div class="mobile-stage">
+    <div class="mobile-device-shell">
+      <!-- Android Status Bar (shown cleanly when previewed on wide desktop) -->
+      <div class="device-status-bar" aria-hidden="true">
+        <span>09:41</span>
+        <span class="punch-hole"></span>
+        <span>5G · 98%</span>
+      </div>
+
+      <!-- Android Material × Clear Liquid Glass Top App Bar -->
+      <header class="mobile-topbar lg-surface" data-no-rim="1" role="banner">
+        <button class="ub-brand" id="brandHome" type="button" aria-label="校园集市首页">
+          <span class="ub-brand-word" style="font-size:18px">校园集市</span>
+        </button>
+        <button type="button" class="ub-account-pill light-pill lg-surface" id="accountPillBtn">
+          <span class="ub-account-avatar" id="accountAvatar">林</span>
+          <span id="accountLabel">小林</span>
+        </button>
+      </header>
+
+      <main id="appMain" class="ub-main" role="main"></main>
+
+      <!-- Material 3 Floating Action Button (FAB) in Clear Liquid Glass -->
+      <button type="button" class="android-fab lg-surface lg-dark" data-glass-tone="dark" data-gl-shader="1" data-nav="publish" aria-label="发布闲置">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        <span>发闲置</span>
+      </button>
+
+      <!-- Android 4-Destination Bottom Navigation Bar -->
+      <nav class="android-bottom-bar lg-surface" data-no-rim="1" id="mobileNav" aria-label="Android 底部导航"></nav>
+    </div>
+  </div>
+
+  <dialog id="ubModal" class="ub-modal lg-surface" data-gl-shader="1" aria-modal="true"></dialog>
+  <div id="ubToast" class="ub-toast lg-surface lg-dark" data-glass-tone="dark" role="status" aria-live="polite"></div>
+
+  <script src="liquid-glass.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

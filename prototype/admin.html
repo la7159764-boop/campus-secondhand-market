@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" data-glass-style="clear">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校园集市 · 校园管理员治理端口</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-portal="admin" data-platform="imac">
+  <!-- Standalone Clear Liquid Glass Admin Header -->
+  <header class="ub-header lg-surface lg-dark" data-glass-tone="dark" data-no-refract="1" data-no-rim="1" role="banner">
+    <div class="ub-header-inner">
+      <div class="ub-header-left">
+        <button class="ub-brand" id="brandHome" type="button" aria-label="治理中心首页">
+          <span class="ub-brand-word">校园集市</span>
+          <span class="ub-brand-sub">ADMIN CONSOLE</span>
+        </button>
+      </div>
+
+      <nav class="ub-nav lg-segmented lg-dark" id="adminNav" aria-label="治理端口导航"></nav>
+
+      <div class="ub-header-right">
+        <a href="index.html" class="ub-portal-back lg-surface lg-dark" data-glass-tone="dark">返回入口</a>
+        <span class="ub-account-pill lg-surface lg-dark" data-glass-tone="dark" style="cursor:default">
+          <span class="ub-account-avatar">管</span>
+          <span id="adminAccountLabel">校园管理员</span>
+        </span>
+        <button type="button" class="ub-portal-back lg-surface lg-dark" data-glass-tone="dark" id="btnAdminLogout">退出</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="ub-main" role="main"></main>
+
+  <dialog id="ubModal" class="ub-modal lg-surface" data-gl-shader="1" aria-modal="true"></dialog>
+  <div id="ubToast" class="ub-toast lg-surface lg-dark" data-glass-tone="dark" role="status" aria-live="polite"></div>
+
+  <script src="liquid-glass.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

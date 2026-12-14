@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-glass-style="clear">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>校园集市 · iOS 客户端</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-portal="client" data-platform="ios">
+  <div class="mobile-stage">
+    <div class="mobile-device-shell">
+      <!-- iOS Dynamic Island Status Bar (shown cleanly when previewed on wide desktop) -->
+      <div class="device-status-bar" aria-hidden="true">
+        <span>9:41</span>
+        <span class="dynamic-island"></span>
+        <span>5G · 100%</span>
+      </div>
+
+      <!-- iOS Clear Liquid Glass Sticky Top Header -->
+      <header class="mobile-topbar lg-surface" data-no-rim="1" role="banner">
+        <button class="ub-brand" id="brandHome" type="button" aria-label="校园集市首页">
+          <span class="ub-brand-word" style="font-size:18px">校园集市</span>
+        </button>
+        <button type="button" class="ub-account-pill light-pill lg-surface" id="accountPillBtn">
+          <span class="ub-account-avatar" id="accountAvatar">林</span>
+          <span id="accountLabel">小林</span>
+        </button>
+      </header>
+
+      <main id="appMain" class="ub-main" role="main"></main>
+
+      <!-- Floating iOS 26 Clear Liquid Glass 5-Tab Dock -->
+      <nav class="ios-dock lg-surface" id="mobileNav" data-gl-shader="1" aria-label="iOS 底部导航"></nav>
+    </div>
+  </div>
+
+  <dialog id="ubModal" class="ub-modal lg-surface" data-gl-shader="1" aria-modal="true"></dialog>
+  <div id="ubToast" class="ub-toast lg-surface lg-dark" data-glass-tone="dark" role="status" aria-live="polite"></div>
+
+  <script src="liquid-glass.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

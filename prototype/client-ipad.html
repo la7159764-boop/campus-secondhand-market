@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN" data-glass-style="clear">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>校园集市 · iPad 客户端</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-portal="client" data-platform="ipad">
+  <div class="plat-shell">
+    <!-- iPadOS 26 Clear Liquid Glass Split-View Sidebar -->
+    <aside class="plat-sidebar" aria-label="iPad 侧边栏导航">
+      <div class="plat-sidebar-brand">
+        <button class="ub-brand" id="brandHome" type="button" aria-label="校园集市首页">
+          <span class="ub-brand-word">校园集市</span>
+          <span class="ub-brand-sub" style="color:#6c707a">iPad</span>
+        </button>
+      </div>
+
+      <nav class="lg-segmented lg-segmented-vertical" id="sideNav" aria-label="主导航"></nav>
+
+      <div class="plat-sidebar-foot">
+        <button type="button" class="ub-account-pill light-pill lg-surface" id="accountPillBtn" style="width:100%;justify-content:flex-start">
+          <span class="ub-account-avatar" id="accountAvatar">林</span>
+          <span id="accountLabel">小林</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="plat-workspace">
+      <main id="appMain" class="ub-main" role="main"></main>
+      <footer class="ub-footer" role="contentinfo">
+        <div class="ub-footer-inner">
+          <div class="ub-footer-bottom" style="padding-top:0">
+            <span>© 2026 校园集市 · iPadOS 校园二手交易平台</span>
+            <span>校内实名认证 · 公共区域面交验货</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <dialog id="ubModal" class="ub-modal lg-surface" data-gl-shader="1" aria-modal="true"></dialog>
+  <div id="ubToast" class="ub-toast lg-surface lg-dark" data-glass-tone="dark" role="status" aria-live="polite"></div>
+
+  <script src="liquid-glass.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

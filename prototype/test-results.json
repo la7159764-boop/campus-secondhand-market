@@ -1,0 +1,23 @@
+{
+  "tested_at": "2026-12-08",
+  "version": "3.0 (Clear Liquid Glass Only · Dual Portals · 5-Platform Strict Adaptation)",
+  "method": "Node.js 后端并发与权限测试 (11项) + Chromium Playwright 全平台与管理员端端到端测试",
+  "api_passed": 11,
+  "e2e_passed": 11,
+  "total_passed": 22,
+  "passed": [
+    "全平台入口中心（5大客户端 + 独立管理员端口）渲染与链接验证通过",
+    "导航栏选项间鼠标滑动通透液态玻璃透镜（连续插值+液态拉伸）验证通过",
+    "iMac 客户端（1440x900 4列网格）纯净度、通透下拉筛选与 0 横向溢出通过",
+    "客户端发布与 XSS 安全转义验证通过",
+    "客户端强制拦截管理员账号混登，彻底隔离权限边界",
+    "Windows 11 客户端（1366x768 NavigationView + 3列工作区）严格适配通过",
+    "iPad 客户端（横屏 1180x820 & 竖屏 820x1180 分栏侧边栏）严格适配通过",
+    "iOS 客户端（390x844 悬浮通透 5 栏 Dock + 0 横向溢出）严格适配通过",
+    "Android 客户端（360x800 & 412x915 Material FAB + 4 栏底栏 + 0 溢出）严格适配通过",
+    "独立管理员治理端口（通透玻璃 + 独立登录鉴权 + 举报处置 + 审计日志）验证通过",
+    "离线双击 client-imac.html 自动降级运行通过"
+  ],
+  "console_errors": [],
+  "page_errors": []
+}
